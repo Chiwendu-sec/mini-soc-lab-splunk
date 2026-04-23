@@ -1,0 +1,11 @@
+# bruteforce_sim.py
+
+import time
+
+ip = "45.33.32.156"
+
+for i in range(6):
+    print(f"Failed login attempt from {ip}")
+    time.sleep(1)
+
+print("Simulation complete")

@@ -1,0 +1,4 @@
+index=main "Failed password"
+| rex "from (?<ip>\d+\.\d+\.\d+\.\d+)"
+| stats count by ip
+| where count > 3
